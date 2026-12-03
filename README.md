@@ -10,12 +10,12 @@ I build reporting people can trust. Over the past 4+ years I've built SQL and Po
 
 | | What I found | Built with |
 | --- | --- | --- |
+| [**Revenue up 16%, gross profit down 35%**](https://github.com/maazbinsalman/corbel-margin-audit) | A services group's FY2025 margin fell from 35.9% to 20.2%. Data & Analytics made 8.7%, $2.27M of contractor cost was missing from timesheets, and $2.55M of invoices weren't in the ledger. Ends in a one-page CEO memo. | Python, SQL, Power BI, DAX |
 | [**Sales held flat. Existing customers cut £2.1M.**](https://github.com/maazbinsalman/customer-retention-early-warning) | 1M real transactions from a UK online retailer. Existing customers ordered 38% less often; an early-warning rule I backtested flags customers twice as likely to stop buying. | Python, SQL, backtesting, Power BI |
 | [**Can you trust USDA's calorie numbers?**](https://github.com/maazbinsalman/usda-nutrition-data-audit) | 13,225 USDA foods against eight validation rules: 197 fail, 26 look like real errors. Rebuilding calories with 4-9-4 puts 1 in 9 foods more than 10% off. | Python, SQL, data quality |
-| [**Revenue up 13%, margin down 10 points**](https://github.com/maazbinsalman/services-margin-audit) | An engineering consultancy's project reports showed margin rising to 65%. Costed properly, it fell from 42% to 32%, because of falling utilization, agency spend and fixed-fee overruns. | Python, SQL, Power BI, DAX |
 | [**A $5 price rise, and ads that paid for sales already won**](https://github.com/maazbinsalman/ecommerce-search-ads-pricing) | An Amazon brand's price rise cut its share of generic-search purchases from 12.1% to 7.9%, and its branded ads returned 1.8x, not the 9.3x reported. | Python, SQL, regression, Power BI |
 
-The first two use real public data. The last two use synthetic data I generated, so everything can be shared and rerun.
+The first is a take-home case study I did, with the company, names and amounts changed; the findings are as I found them. The next two use real public data, and the last uses synthetic data I generated.
 
 ### From my day job
 
