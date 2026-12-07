@@ -12,10 +12,11 @@ I build reporting people can trust. Over the past 4+ years I've built SQL and Po
 | --- | --- | --- |
 | [**Revenue up 16%, gross profit down 35%**](https://github.com/maazbinsalman/corbel-margin-audit) | A services group's FY2025 margin fell from 35.9% to 20.2%. Data & Analytics made 8.7%, $2.27M of contractor cost was missing from timesheets, and $2.55M of invoices weren't in the ledger. Ends in a one-page CEO memo. | Python, SQL, Power BI, DAX |
 | [**Seen as often in search, chosen less**](https://github.com/maazbinsalman/alderleaf-amazon-analysis) | A supplements brand on Amazon kept its search visibility, but its share of purchases fell from 12.5% to 8.1%. The best seller wins the click and loses at the cart, generic ads return 2.87x, and a $1 price rise adds about $900 a month. | Python, Power BI, pricing model |
+| [**Can we trust this number?**](https://github.com/maazbinsalman/report-trust-check) | A tool that checks a report against its source after every refresh and explains each difference. On made-up data it traced a $300K gap to four causes, including a join that loaded 1,943 lines twice, and matched 92 of 93 KPI cells in a migration check. | Python, SQL, pandas |
 | [**Sales held flat. Existing customers cut £2.1M.**](https://github.com/maazbinsalman/customer-retention-early-warning) | 1M real transactions from a UK online retailer. Existing customers ordered 38% less often; an early-warning rule I backtested flags customers twice as likely to stop buying. | Python, SQL, backtesting, Power BI |
 | [**Can you trust USDA's calorie numbers?**](https://github.com/maazbinsalman/usda-nutrition-data-audit) | 13,225 USDA foods against eight validation rules: 197 fail, 26 look like real errors. Rebuilding calories with 4-9-4 puts 1 in 9 foods more than 10% off. | Python, SQL, data quality |
 
-The first two are take-home case studies I did, with names and amounts changed; the findings are as I found them. The other two use real public data.
+The first two are case studies I did, with company details anonymised; the findings are as I found them. The third is a tool run on made-up data with real-world problems planted in it. The last two use real public data.
 
 ### From my day job
 
