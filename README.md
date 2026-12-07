@@ -14,9 +14,10 @@ I build reporting people can trust. Over the past 4+ years I've built SQL and Po
 | [**Seen as often in search, chosen less**](https://github.com/maazbinsalman/alderleaf-amazon-analysis) | A supplements brand on Amazon kept its search visibility, but its share of purchases fell from 12.5% to 8.1%. The best seller wins the click and loses at the cart, generic ads return 2.87x, and a $1 price rise adds about $900 a month. | Python, Power BI, pricing model |
 | [**Can we trust this number?**](https://github.com/maazbinsalman/report-trust-check) | A tool that checks a report against its source after every refresh and explains each difference. On made-up data it traced a $300K gap to four causes, including a join that loaded 1,943 lines twice, and matched 92 of 93 KPI cells in a migration check. | Python, SQL, pandas |
 | [**Orders not filled in full**](https://github.com/maazbinsalman/order-fill-rate) | A daily report that ranks unfilled order lines by the sales they cost and names a likely cause and owner for each item. Over 120 days, $1.01M wasn't shipped; 36% came from items nobody had reordered, and 50 items caused 54% of it. | SQL, Python, Excel |
+| [**A daily partner data feed that arrives every day**](https://github.com/maazbinsalman/partner-data-feed) | What it takes to make a simple query-save-upload feed reliable. Over 90 days of late loads, glitches and dropped connections, a basic script delivered 71% of days; the reliable feed delivered all of them, sent no wrong files and raised 6 alerts. | Python, SQL, SFTP |
 | [**Sales held flat. Existing customers cut £2.1M.**](https://github.com/maazbinsalman/customer-retention-early-warning) | 1M real transactions from a UK online retailer. Existing customers ordered 38% less often; an early-warning rule I backtested flags customers twice as likely to stop buying. | Python, SQL, backtesting, Power BI |
 
-The first two are case studies I did, with company details anonymised; the findings are as I found them. The next two are tools run on made-up data with real-world problems built in. The last uses real public data.
+The first two are case studies I did, with company details anonymised; the findings are as I found them. The next three are tools run on made-up data with real-world problems built in. The last uses real public data.
 
 ### From my day job
 
