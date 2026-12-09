@@ -24,6 +24,7 @@ The [portfolio](https://maazbinsalman.github.io) shows where each step happened 
 
 | | What it shows | Built with |
 | --- | --- | --- |
+| [**One operating review instead of six spreadsheets**](https://github.com/maazbinsalman/halden-operating-review) | A six-page Power BI report for a distributor's leadership: a profit bridge, customers fading, orders not shipped, slow stock, delivery cost and receivables really at risk. Every headline figure is checked against an independent calculation. | Power BI, DAX, Python |
 | [**Revenue up 16%. Gross profit down 35%.**](https://github.com/maazbinsalman/corbel-margin-audit) | A services group billed more than ever and earned far less. One business line ran at 8.7% margin and $2.27M of contractor cost was missing from timesheets. Ends in a one-page plan for the CEO. | Python, SQL, Power BI |
 | [**Why a supplements brand was losing buyers on Amazon**](https://github.com/maazbinsalman/alderleaf-amazon-analysis) | A supplements brand on Amazon kept its visibility but its share of purchases fell from 12.5% to 8.1%. Brand-name ads mostly paid for sales already won, and a $1 price rise was worth about $900 a month. | Python, Power BI |
 | [**A flat year that hid a £2.1M drop from existing customers**](https://github.com/maazbinsalman/customer-retention-early-warning) | 1M real transactions from a UK online retailer. A flat year hid a fade in the best accounts. A backtested early warning: flagged customers stopped buying at 41% against 19% for everyone else. | Python, SQL, Power BI |
@@ -31,7 +32,7 @@ The [portfolio](https://maazbinsalman.github.io) shows where each step happened 
 | [**Orders not filled in full**](https://github.com/maazbinsalman/order-fill-rate) | Ranks unfilled order lines by the sales they cost and names an owner for each. 36% of the loss came from items nobody had reordered. | SQL, Python |
 | [**A daily partner feed that arrives every day**](https://github.com/maazbinsalman/partner-data-feed) | What it takes to make "query, save, upload" reliable. Over 90 rough days, a basic script delivered on 71% of days; this one delivered every day. | Python, SQL, SFTP |
 
-The first two are interview cases with names changed. The retention project uses real public data. The last three use made-up data with real problems built in.
+The first and the last three use made-up data with real problems built in. The two interview cases have names changed. The retention project uses real public data.
 
 ### From my jobs
 
