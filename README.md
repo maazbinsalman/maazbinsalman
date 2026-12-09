@@ -38,7 +38,7 @@ The first two are interview cases with names changed. The retention project uses
 The code belongs to my employers, so it isn't here. What it did:
 
 - Replaced manual Excel exports with one reporting model in SQL Server and Power BI, built with a colleague: 100+ KPIs over 150M+ sales records, saving an estimated 30–40 hours of manual work a week.
-- Moved the main report's 40+ queries to Snowflake, with 25+ KPIs matching to 99.9%.
+- Moved the main report's 40+ queries to Snowflake, with each of 25+ KPIs matching the old system to 99.9% or better.
 - Answered "which of our reports does anyone use?" from the database in a day, instead of surveying every team. About a quarter were in regular use.
 - Built a £14M+ claims reconciliation for 15 UK healthcare practices that surfaced a £3.2M gap, most of it later recovered.
 - Cut a nightly refresh across 10+ SQL Server environments from 6–8+ hours, often failing, to 2–3 hours, by refreshing data by how often clients actually used it.
