@@ -1,40 +1,50 @@
 ## Maaz Bin Salman
 
-**Senior Data Analyst & Power BI Reporting Lead** · SQL · Power BI · DAX · Data Modeling · Python · Microsoft Fabric · Snowflake · DP-600 & DP-700 certified
+Senior data analyst in Lahore, Pakistan, working US hours. **I help businesses make decisions with data they can trust.**
 
-I build reporting people can trust. Over the past 4+ years I've built SQL and Power BI reporting for US and UK organizations in wholesale, healthcare finance and healthcare quality reporting. A lot of it starts with one question: *"Can we trust this number?"*
+For four years I've built reporting for companies in the US and UK, in wholesale distribution, healthcare billing and healthcare quality. Mostly SQL and Power BI, with Snowflake and Python where they help.
 
-[Portfolio](https://maazbinsalman.github.io) · [LinkedIn](https://www.linkedin.com/in/maazbinsalman/) · maaz.salman08@gmail.com
+I keep one rule. If a report doesn't change a decision, save someone time or catch a mistake, it shouldn't exist.
 
-### Case studies
+[Portfolio](https://maazbinsalman.github.io) | [LinkedIn](https://www.linkedin.com/in/maazbinsalman/) | maaz.salman08@gmail.com
 
-| | What I found | Built with |
+### How I work
+
+1. **Understand the need.** Before touching data, I find out what decision someone is trying to make.
+2. **Find the data.** The answer usually already exists somewhere, often where nobody thought to look.
+3. **Connect the dots.** Sales, purchasing, stock, customers and finance have to agree before anyone can rely on them.
+4. **Build the solution.** The simplest thing that answers the question properly.
+5. **Share it where people already are.** A report nobody opens has no impact.
+6. **Verify it.** Before anyone relies on a number, I check it against the source.
+7. **Validate the impact.** After launch I check whether it changed anything. If it didn't, I fix it or retire it.
+
+The [portfolio](https://maazbinsalman.github.io) shows where each step happened in real work.
+
+### Projects
+
+| | What it shows | Built with |
 | --- | --- | --- |
-| [**Revenue up 16%, gross profit down 35%**](https://github.com/maazbinsalman/corbel-margin-audit) | A services group's FY2025 margin fell from 35.9% to 20.2%. Data & Analytics made 8.7%, $2.27M of contractor cost was missing from timesheets, and $2.55M of invoices weren't in the ledger. Ends in a one-page CEO memo. | Python, SQL, Power BI, DAX |
-| [**Seen as often in search, chosen less**](https://github.com/maazbinsalman/alderleaf-amazon-analysis) | A supplements brand on Amazon kept its search visibility, but its share of purchases fell from 12.5% to 8.1%. The best seller wins the click and loses at the cart, generic ads return 2.87x, and a $1 price rise adds about $900 a month. | Python, Power BI, pricing model |
-| [**Can we trust this number?**](https://github.com/maazbinsalman/report-trust-check) | A tool that checks a report against its source after every refresh and explains each difference. On made-up data it traced a $300K gap to four causes, including a join that loaded 1,943 lines twice, and matched 92 of 93 KPI cells in a migration check. | Python, SQL, pandas |
-| [**Orders not filled in full**](https://github.com/maazbinsalman/order-fill-rate) | A daily report that ranks unfilled order lines by the sales they cost and names a likely cause and owner for each item. Over 120 days, $1.01M wasn't shipped; 36% came from items nobody had reordered, and 50 items caused 54% of it. | SQL, Python, Excel |
-| [**A daily partner data feed that arrives every day**](https://github.com/maazbinsalman/partner-data-feed) | What it takes to make a simple query-save-upload feed reliable. Over 90 days of late loads, glitches and dropped connections, a basic script delivered 71% of days; the reliable feed delivered all of them, sent no wrong files and raised 6 alerts. | Python, SQL, SFTP |
-| [**Sales held flat. Existing customers cut £2.1M.**](https://github.com/maazbinsalman/customer-retention-early-warning) | 1M real transactions from a UK online retailer. Existing customers ordered 38% less often; an early-warning rule I backtested flags customers twice as likely to stop buying. | Python, SQL, backtesting, Power BI |
+| [**Revenue up 16%. Gross profit down 35%.**](https://github.com/maazbinsalman/corbel-margin-audit) | A services group billed more than ever and earned far less. One business line ran at 8.7% margin and $2.27M of contractor cost was missing from timesheets. Ends in a one-page plan for the CEO. | Python, SQL, Power BI |
+| [**Seen as often in search. Chosen less.**](https://github.com/maazbinsalman/alderleaf-amazon-analysis) | A supplements brand on Amazon kept its visibility but its share of purchases fell from 12.5% to 8.1%. Brand-name ads mostly paid for sales already won, and a $1 price rise was worth about $900 a month. | Python, Power BI |
+| [**Sales held flat. Existing customers cut £2.1M.**](https://github.com/maazbinsalman/customer-retention-early-warning) | 1M real transactions from a UK online retailer. A flat year hid a fade in the best accounts. A backtested early warning: flagged customers stopped buying at 41% against 19% for everyone else. | Python, SQL, Power BI |
+| [**Can we trust this number?**](https://github.com/maazbinsalman/report-trust-check) | A check that runs after every refresh, compares a report with its source and explains each difference. In the demo a $300K gap traces back to four causes. | Python, SQL |
+| [**Orders not filled in full**](https://github.com/maazbinsalman/order-fill-rate) | Ranks unfilled order lines by the sales they cost and names an owner for each. 36% of the loss came from items nobody had reordered. | SQL, Python |
+| [**A daily partner feed that arrives every day**](https://github.com/maazbinsalman/partner-data-feed) | What it takes to make "query, save, upload" reliable. Over 90 rough days, a basic script delivered on 71% of days; this one delivered every day. | Python, SQL, SFTP |
 
-The first two are case studies I did, with company details anonymised; the findings are as I found them. The next three are tools run on made-up data with real-world problems built in. The last uses real public data.
+The first two are interview cases with names changed. The retention project uses real public data. The last three use made-up data with real problems built in.
 
-### From my day job
+### From my jobs
 
-The code for this work belongs to my employers, so it isn't here, but this is what it does:
+The code belongs to my employers, so it isn't here. What it did:
 
-- Built my company's first central reporting model on SQL Server and Power BI: 150M+ sales records and 100+ KPIs, refreshed daily. It saves an estimated 30–40 hours of manual work a week.
-- After every refresh, a SQL and Python check compares 25 key measures in Power BI with the source data and flags any difference.
-- Migrated our main report's 40+ queries to Snowflake, with a 99.9% match across 25+ KPIs.
-- Built a claims reconciliation covering £14M+ across 15 UK healthcare practices. It surfaced a £3.2M gap, and finance later recovered most of it.
-- Redesigned a nightly refresh across 10+ SQL Server environments, cutting a 6–8+ hour job that often failed to 2–3 hours.
+- Replaced manual Excel exports with one reporting model in SQL Server and Power BI, built with a colleague: 100+ KPIs over 150M+ sales records, saving an estimated 30–40 hours of manual work a week.
+- Moved the main report's 40+ queries to Snowflake, with 25+ KPIs matching to 99.9%.
+- Answered "which of our reports does anyone use?" from the database in a day, instead of surveying every team. About a quarter were in regular use.
+- Built a £14M+ claims reconciliation for 15 UK healthcare practices that surfaced a £3.2M gap, most of it later recovered.
+- Cut a nightly refresh across 10+ SQL Server environments from 6–8+ hours, often failing, to 2–3 hours.
 
-### Tools
+### Tools and certifications
 
-- **BI:** Power BI, DAX, Power Query, data modeling, row-level security, paginated reports
-- **Data:** SQL Server (stored procedures, CTEs, window functions, query tuning), Snowflake, Microsoft Fabric
-- **Automation:** Python (pandas, SQLAlchemy), SFTP, Excel
+Power BI (DAX, Power Query, paginated reports), SQL Server, Snowflake, Microsoft Fabric, Python (pandas).
 
-### Certifications
-
-Microsoft Certified: Fabric Data Engineer Associate (DP-700) · Microsoft Certified: Fabric Analytics Engineer Associate (DP-600) · Google Advanced Data Analytics · McKinsey Forward Program
+Microsoft Certified: Fabric Data Engineer Associate (DP-700) and Fabric Analytics Engineer Associate (DP-600). Google Advanced Data Analytics. McKinsey Forward Program.
