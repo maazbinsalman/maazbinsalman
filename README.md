@@ -41,7 +41,8 @@ The code belongs to my employers, so it isn't here. What it did:
 - Moved the main report's 40+ queries to Snowflake, with 25+ KPIs matching to 99.9%.
 - Answered "which of our reports does anyone use?" from the database in a day, instead of surveying every team. About a quarter were in regular use.
 - Built a £14M+ claims reconciliation for 15 UK healthcare practices that surfaced a £3.2M gap, most of it later recovered.
-- Cut a nightly refresh across 10+ SQL Server environments from 6–8+ hours, often failing, to 2–3 hours.
+- Cut a nightly refresh across 10+ SQL Server environments from 6–8+ hours, often failing, to 2–3 hours, by refreshing data by how often clients actually used it.
+- Learned a clinical quality reporting system after its expert left, and got three new measures through US health IT certification on the first attempt.
 
 ### Tools and certifications
 
